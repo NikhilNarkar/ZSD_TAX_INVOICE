@@ -1,0 +1,10 @@
+@EndUserText.label: 'Service Definition for TAX INVOICE SCRAP'
+@ObjectModel.leadingEntity.name: 'ZI_TAX_INV_SCRP'
+define service ZSD_TAX_INV_FDP_SCRP {
+  expose ZC_TAX_INV_SCRP;
+  expose ZI_TAX_INV_SCRP       as Header;
+  expose ZI_TAX_INV_ITEM_SCRP  as Item;
+  expose ZI_TAX_INV_ITEM_SCRP1 as Item1;
+  expose ZI_TAX_INV_ITEM_SCRP2 as Item2;
+  expose ZI_TAX_INV_ITEM_SCRP3 as Item3;
+}

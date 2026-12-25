@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for TAX INVOICE'
+define service ZSD_TAX_INV {
+  expose ZC_TAX_INV;
+}

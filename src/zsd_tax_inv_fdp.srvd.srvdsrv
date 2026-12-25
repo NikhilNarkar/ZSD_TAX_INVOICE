@@ -1,0 +1,10 @@
+@EndUserText.label: 'Service Definition for Tax Invoice'
+@ObjectModel.leadingEntity.name: 'ZI_TAX_INV'
+define service ZSD_TAX_INV_FDP {
+  expose ZC_TAX_INV;
+  expose ZI_TAX_INV       as Header;
+  expose ZI_TAX_INV_ITEM  as Item;
+  expose ZI_TAX_INV_ITEM1 as Item1;
+  expose ZI_TAX_INV_ITEM2 as Item2;
+  expose ZI_TAX_INV_ITEM3 as Item3;
+}
